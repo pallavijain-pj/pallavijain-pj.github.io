@@ -71,7 +71,8 @@ h3.sub{font-family:var(--mono);font-size:11.5px;font-weight:400;letter-spacing:.
 .ongoing{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
 .og{border-left:2px solid var(--warm);padding-left:18px}
 .og-k{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--warm);margin-bottom:8px}
-.og p{font-family:var(--serif);font-size:20px;line-height:1.45;color:var(--body)}
+.og h4{font-family:var(--serif);font-size:23px;font-weight:400;line-height:1.25;color:var(--ink);margin-bottom:10px}
+.og p{font-size:15px;line-height:1.65;color:var(--body)}
 .now{margin-top:48px;max-width:760px;font-family:var(--serif);font-size:23px;font-style:italic;line-height:1.5;color:var(--body);border-left:2px solid var(--warm);padding-left:22px}
 .now b{font-family:var(--mono);font-style:normal;font-weight:400;font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:var(--warm);display:block;margin-bottom:6px}
 
@@ -213,9 +214,9 @@ footer{padding:28px 96px;border-top:1px solid var(--line);font-family:var(--mono
   </div>
   <h3 class="sub">Ongoing projects</h3>
   <div class="ongoing">
-    <div class="og"><span class="og-k">ELLIOT</span><p>I use instruction tuning to adapt vision–language models to satellite imagery and evaluate how well they generalise across Earth observation tasks.</p></div>
-    <div class="og"><span class="og-k">Sparse feature discovery</span><p>I compare sparse autoencoders trained on pretrained image embeddings and test whether the same features recur across runs and correspond to recognisable land-surface patterns.</p></div>
-    <div class="og"><span class="og-k">Temporal representations</span><p>I use lightweight probes and controlled changes to observation sequences to test whether models encode event order and duration beyond what seasonal cues can explain.</p></div>
+    <div class="og"><span class="og-k">ELLIOT · Horizon Europe</span><h4>From general-purpose vision–language models to satellite imagery</h4><p>What carries over when a vision–language model moves from everyday images to satellite imagery? The project explores how instruction tuning helps models adapt to Earth observation and how well that adaptation transfers across sensors and tasks.</p></div>
+    <div class="og"><span class="og-k">Interpretability</span><h4>What do satellite models see?</h4><p>A model may recognise a landscape, but which features does it pick up along the way? Sparse autoencoders help test whether features associated with forests, croplands or built-up areas emerge consistently across training runs.</p></div>
+    <div class="og"><span class="og-k">Temporal representations</span><h4>Can satellite models tell when something changed?</h4><p>A landscape can look similar in two images even if the changes that preceded them unfolded differently. By changing the order and timing of observations, this project tests whether models capture when a change began and how long it lasted, even outside the usual season.</p></div>
   </div>
 </section>
 
