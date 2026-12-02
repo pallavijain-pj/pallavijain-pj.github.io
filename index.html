@@ -25,6 +25,10 @@ nav .wrap{display:flex;gap:20px;align-items:center;height:56px;overflow-x:auto;w
 nav .brand{font-weight:600;color:var(--head);margin-right:auto}
 nav a{color:var(--muted);font-size:15px}
 header{padding:56px 0 32px}
+section[id]{scroll-margin-top:72px}
+.role{margin-bottom:6px !important}
+.tagline{font-size:17px;color:var(--text);margin:0 0 18px;max-width:640px}
+.theme .tl-link{display:inline-block;margin-top:10px;font-size:14px;font-weight:500}
 .hero{display:flex;align-items:center;gap:32px}
 .photo{width:150px;height:150px;border-radius:50%;object-fit:cover;flex-shrink:0;border:3px solid var(--chip)}
 h1{font-family:'Source Serif 4',Georgia,serif;font-size:40px;line-height:1.15;color:var(--head);margin:0 0 8px}
@@ -83,6 +87,7 @@ footer{padding:28px 0 48px;color:var(--muted);font-size:14px;border-top:1px soli
   <div>
   <h1>Pallavi Jain, PhD</h1>
   <p class="role">Postdoctoral Researcher · Image and Signal Processing (ISP) group · Universitat de València</p>
+  <p class="tagline">I develop multimodal learning methods for Earth observation and study how the representations they learn transfer across sensors, locations and seasons.</p>
   <div class="links">
     <a class="primary" href="cv.pdf">CV (PDF)</a>
     <a href="https://scholar.google.com/citations?user=MMYyjyIAAAAJ">Google Scholar</a>
@@ -106,14 +111,18 @@ footer{padding:28px 0 48px;color:var(--muted);font-size:14px;border-top:1px soli
     <div class="theme">
       <h3>Self-supervised learning across sensors</h3>
       <p>Learning from optical and radar (Sentinel-1/2) imagery without labels, using different sensors as views of the same scene.</p>
+      <a class="tl-link" href="https://doi.org/10.1109/JSTARS.2022.3204888">RS-BYOL (JSTARS 2022) →</a>
     </div>
     <div class="theme">
       <h3>Cross-view vision–language learning</h3>
       <p>Aligning satellite images and time series with geotagged ground photographs and text for zero-shot mapping of land use, crops and habitats.</p>
+      <a class="tl-link" href="https://ieeexplore.ieee.org/document/11147604">SenCLIP (WACV 2025) →</a><br>
+      <a class="tl-link" style="margin-top:4px" href="https://doi.org/10.1016/j.isprsjprs.2026.03.043">TimeSenCLIP (ISPRS 2026) →</a>
     </div>
     <div class="theme">
       <h3>Interpretability and reliability</h3>
       <p>Testing what learned features encode with sparse autoencoders and concept annotations, and studying label noise in remote-sensing data.</p>
+      <a class="tl-link" href="https://doi.org/10.1007/978-3-032-36987-1_37">Sparse autoencoders (ECCV 2026) →</a>
     </div>
   </div>
   <div class="now">
