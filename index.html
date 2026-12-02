@@ -88,6 +88,7 @@ h3.sub{font-family:var(--mono);font-size:11.5px;font-weight:400;letter-spacing:.
 .pub-title a:hover{color:var(--accent)}
 .authors{font-size:13.5px;color:var(--muted);margin-bottom:14px}
 .authors b{color:var(--ink);font-weight:600}
+.pub-desc{font-size:14.5px;color:var(--body);line-height:1.55;margin-bottom:16px}
 .pub-links{margin-top:auto;font-family:var(--mono);font-size:11.5px;letter-spacing:.05em}
 .pub-links a{margin-right:16px}
 .plist{list-style:none}
@@ -164,8 +165,7 @@ footer{padding:28px 96px;border-top:1px solid var(--line);font-family:var(--mono
   <div class="hero-left">
     <p class="eyebrow">Postdoctoral Researcher · Machine Learning for Earth Observation</p>
     <h1>Pallavi<br><em>Jain</em></h1>
-    <p class="hero-bio">I develop self-supervised and multimodal learning methods that bring satellite observations, ground-level imagery and text into a shared representation space, and test how well these representations transfer across sensors, locations and seasons.</p>
-    <p class="hero-bio">At the Image and Signal Processing group of the Universitat de València, I work with Prof. Gustau Camps-Valls on the Horizon Europe project ELLIOT, adapting multimodal vision–language models to Earth observation through instruction tuning and studying how adaptation affects the quality, generalisation and reliability of their representations.</p>
+    <p class="hero-bio">My research focuses on how self-supervised and multimodal models learn from satellite observations, and how well those representations transfer across sensors, locations and seasons.</p>
     <div class="hero-links">
       <a class="btn btn-accent" href="cv.pdf">Download CV</a>
       <a class="btn" href="https://scholar.google.com/citations?user=MMYyjyIAAAAJ">Scholar</a>
@@ -214,8 +214,8 @@ footer{padding:28px 96px;border-top:1px solid var(--line);font-family:var(--mono
   </div>
   <h3 class="sub">Ongoing projects</h3>
   <div class="ongoing">
-    <div class="og"><span class="og-k">ELLIOT · Horizon Europe</span><h4>Foundation models for Earth observation</h4><p>How can vision–language models gain Earth observation capabilities without losing their general ones? This work combines satellite foundation models with instruction tuning and compares fine-tuning strategies that improve performance on satellite imagery while preserving general vision–language skills.</p></div>
-    <div class="og"><span class="og-k">Interpretability</span><h4>What do satellite models see?</h4><p>A model may recognise a landscape, but which features does it pick up along the way? Sparse autoencoders help test whether features associated with forests, croplands or built-up areas emerge consistently across training runs.</p></div>
+    <div class="og"><span class="og-k">ELLIOT · Horizon Europe</span><h4>Foundation models for Earth observation</h4><p>ELLIOT studies how satellite foundation models learn representations from Earth observations and how general-purpose vision–language models can be adapted to satellite imagery. The instruction-tuning work compares which fine-tuning strategies improve Earth observation performance while best preserving general vision–language skills.</p></div>
+    <div class="og"><span class="og-k">Interpretability</span><h4>What do satellite models see?</h4><p>A model may recognise a forest, but does it learn a stable “forest” feature? This project asks whether features associated with forests, croplands or built-up areas recur across independently trained sparse autoencoders, and whether they match recognisable land-surface patterns.</p></div>
     <div class="og"><span class="og-k">Temporal representations</span><h4>Can satellite models tell when something changed?</h4><p>A landscape can look similar in two images even if the changes that preceded them unfolded differently. By changing the order and timing of observations, this project tests whether models capture when a change began and how long it lasted, even outside the usual season.</p></div>
   </div>
 </section>
@@ -229,6 +229,7 @@ footer{padding:28px 96px;border-top:1px solid var(--line);font-family:var(--mono
         <div class="venue">ISPRS J. Photogramm. Remote Sens. 2026</div>
         <div class="pub-title"><a href="https://doi.org/10.1016/j.isprsjprs.2026.03.043">TimeSenCLIP: A time series vision–language model for remote sensing</a></div>
         <div class="authors"><b>Pallavi Jain</b>, Diego Marcos, Dino Ienco, Roberto Interdonato, Tristan Berchoux</div>
+        <p class="pub-desc">Uses ground-level photographs to supervise learning from single-pixel Sentinel-2 time series.</p>
         <div class="pub-links"><a href="https://doi.org/10.1016/j.isprsjprs.2026.03.043">→ Paper</a><a href="https://github.com/pallavijain-pj/TimeSenCLIP">→ GitHub</a></div>
       </div>
     </div>
@@ -238,6 +239,7 @@ footer{padding:28px 96px;border-top:1px solid var(--line);font-family:var(--mono
         <div class="venue">ECCV 2026</div>
         <div class="pub-title"><a href="https://doi.org/10.1007/978-3-032-36987-1_37">Evaluating the interpretability of sparse autoencoders with concept annotations</a></div>
         <div class="authors">Jonas Klotz, Cassio F. Dantas, <b>Pallavi Jain</b>, Diego Marcos, Begüm Demir</div>
+        <p class="pub-desc">Tests whether sparse-autoencoder features match human-annotated concepts and respond selectively to controlled image changes.</p>
         <div class="pub-links"><a href="https://doi.org/10.1007/978-3-032-36987-1_37">→ Paper</a><a href="https://github.com/JonasKlotz/sae-concept-eval">→ GitHub</a></div>
       </div>
     </div>
@@ -247,6 +249,7 @@ footer{padding:28px 96px;border-top:1px solid var(--line);font-family:var(--mono
         <div class="venue">WACV 2025</div>
         <div class="pub-title"><a href="https://ieeexplore.ieee.org/document/11147604">SenCLIP: Enhancing zero-shot land-use mapping for Sentinel-2 with ground-level prompting</a></div>
         <div class="authors"><b>Pallavi Jain</b>, Dino Ienco, Roberto Interdonato, Tristan Berchoux, Diego Marcos</div>
+        <p class="pub-desc">Uses geotagged ground photographs to adapt CLIP to Sentinel-2 imagery for zero-shot land-use mapping.</p>
         <div class="pub-links"><a href="https://ieeexplore.ieee.org/document/11147604">→ Paper</a><a href="https://github.com/pallavijain-pj/SenCLIP">→ GitHub</a></div>
       </div>
     </div>
@@ -256,6 +259,7 @@ footer{padding:28px 96px;border-top:1px solid var(--line);font-family:var(--mono
         <div class="venue">IEEE JSTARS 2022</div>
         <div class="pub-title"><a href="https://doi.org/10.1109/JSTARS.2022.3204888">Self-supervised learning for invariant representations from multi-spectral and SAR images</a></div>
         <div class="authors"><b>Pallavi Jain</b>, Bianca Schoen-Phelan, Robert Ross</div>
+        <p class="pub-desc">Learns representations without labels by treating multispectral and SAR images of the same place as two views.</p>
         <div class="pub-links"><a href="https://doi.org/10.1109/JSTARS.2022.3204888">→ Paper</a></div>
       </div>
     </div>
