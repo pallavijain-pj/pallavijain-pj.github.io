@@ -25,6 +25,8 @@ nav .wrap{display:flex;gap:20px;align-items:center;height:56px;overflow-x:auto;w
 nav .brand{font-weight:600;color:var(--head);margin-right:auto}
 nav a{color:var(--muted);font-size:15px}
 header{padding:56px 0 32px}
+.hero{display:flex;align-items:center;gap:32px}
+.photo{width:150px;height:150px;border-radius:50%;object-fit:cover;flex-shrink:0;border:3px solid var(--chip)}
 h1{font-family:'Source Serif 4',Georgia,serif;font-size:40px;line-height:1.15;color:var(--head);margin:0 0 8px}
 .role{font-size:18px;color:var(--muted);margin:0 0 18px}
 .links{display:flex;flex-wrap:wrap;gap:10px}
@@ -56,6 +58,8 @@ ul.plain{margin:0;padding-left:20px}
 footer{padding:28px 0 48px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
 @media (max-width:720px){
   h1{font-size:32px}
+  .hero{flex-direction:column;align-items:flex-start;gap:20px}
+  .photo{width:120px;height:120px}
   .themes{grid-template-columns:1fr}
   .tl{grid-template-columns:1fr;gap:0}
   .tl .y{margin-top:6px}
@@ -73,7 +77,9 @@ footer{padding:28px 0 48px;color:var(--muted);font-size:14px;border-top:1px soli
 </div></nav>
 
 <main class="wrap">
-<header>
+<header class="hero">
+  <img class="photo" src="photo.jpg" alt="Portrait of Pallavi Jain" onerror="this.remove()">
+  <div>
   <h1>Pallavi Jain, PhD</h1>
   <p class="role">Postdoctoral Researcher · Image and Signal Processing (ISP) group · Universitat de València</p>
   <div class="links">
@@ -82,6 +88,7 @@ footer{padding:28px 0 48px;color:var(--muted);font-size:14px;border-top:1px soli
     <a href="https://orcid.org/0000-0002-1731-8993">ORCID</a>
     <a href="https://github.com/pallavijain-pj">GitHub</a>
     <a href="https://isp.uv.es/people/postdocs/pallavi/">ISP profile</a>
+  </div>
   </div>
 </header>
 
