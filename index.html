@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pallavi Jain</title>
+<meta name="description" content="Pallavi Jain, postdoctoral researcher at the Image and Signal Processing group, Universitat de València. Multimodal representation learning for Earth observation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#ffffff; --text:#1f2937; --muted:#5b6472; --head:#14213d; --accent:#1f6f80; --accent2:#c9611e; --line:#e5e7eb; --chip:#eef4f6;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#10151d; --text:#e5e7eb; --muted:#a3acb9; --head:#f3f4f6; --accent:#6cc0cf; --accent2:#f0a36c; --line:#2a3340; --chip:#1a2430; }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,Arial,sans-serif;font-size:16.5px;line-height:1.6}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:880px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+nav .wrap{display:flex;gap:20px;align-items:center;height:56px;overflow-x:auto;white-space:nowrap}
+nav .brand{font-weight:600;color:var(--head);margin-right:auto}
+nav a{color:var(--muted);font-size:15px}
+header{padding:56px 0 32px}
+h1{font-family:'Source Serif 4',Georgia,serif;font-size:40px;line-height:1.15;color:var(--head);margin:0 0 8px}
+.role{font-size:18px;color:var(--muted);margin:0 0 18px}
+.links{display:flex;flex-wrap:wrap;gap:10px}
+.links a{display:inline-block;padding:6px 14px;border:1px solid var(--line);border-radius:999px;font-size:14.5px;font-weight:500}
+.links a.primary{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+section{padding:28px 0;border-top:1px solid var(--line)}
+h2{font-family:'Source Serif 4',Georgia,serif;font-size:26px;color:var(--head);margin:0 0 16px}
+p{margin:0 0 12px}
+.themes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:8px}
+.theme{background:var(--chip);border-radius:12px;padding:18px}
+.theme h3{font-size:16px;margin:0 0 6px;color:var(--head)}
+.theme p{font-size:15px;margin:0;color:var(--text)}
+.now{border-left:3px solid var(--accent2);padding:4px 0 4px 16px;margin-top:18px}
+.pubs{list-style:none;padding:0;margin:0}
+.pubs li{padding:12px 0;border-bottom:1px solid var(--line)}
+.pubs li:last-child{border-bottom:none}
+.pt{font-weight:600;color:var(--head)}
+.pa{font-size:15px;color:var(--muted)}
+.pa b{color:var(--text);font-weight:600}
+.pv{font-size:15px}
+.pv em{font-style:normal;color:var(--accent2);font-weight:500}
+.pl a{font-size:14px;margin-right:12px}
+.tl{display:grid;grid-template-columns:150px 1fr;gap:6px 20px}
+.tl .y{color:var(--muted);font-size:15px;font-variant-numeric:tabular-nums}
+.tl .e{margin-bottom:10px}
+.tl .e b{color:var(--head)}
+.tl .e span{display:block;font-size:15px;color:var(--muted)}
+ul.plain{margin:0;padding-left:20px}
+footer{padding:28px 0 48px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+@media (max-width:720px){
+  h1{font-size:32px}
+  .themes{grid-template-columns:1fr}
+  .tl{grid-template-columns:1fr;gap:0}
+  .tl .y{margin-top:6px}
+}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <span class="brand">Pallavi Jain</span>
+  <a href="#research">Research</a>
+  <a href="#publications">Publications</a>
+  <a href="#experience">Experience</a>
+  <a href="#contact">Contact</a>
+</div></nav>
+
+<main class="wrap">
+<header>
+  <h1>Pallavi Jain, PhD</h1>
+  <p class="role">Postdoctoral Researcher · Image and Signal Processing (ISP) group · Universitat de València</p>
+  <div class="links">
+    <a class="primary" href="cv.pdf">CV (PDF)</a>
+    <a href="https://scholar.google.com/citations?user=MMYyjyIAAAAJ">Google Scholar</a>
+    <a href="https://orcid.org/0000-0002-1731-8993">ORCID</a>
+    <a href="https://github.com/pallavijain-pj">GitHub</a>
+    <a href="https://isp.uv.es/people/postdocs/pallavi/">ISP profile</a>
+  </div>
+</header>
+
+<section id="about">
+  <h2>About</h2>
+  <p>I work on machine learning for Earth observation. My research asks how models can learn transferable representations from heterogeneous observations — multispectral and radar imagery, satellite time series, ground-level photographs and text — with limited supervision, and how we can test what those representations encode.</p>
+  <p>At ISP, I work with Prof. Gustau Camps-Valls on the Horizon Europe project <b>ELLIOT</b>, where I use instruction tuning to adapt multimodal vision–language models to Earth observation tasks and study how adaptation affects the quality, generalisation and reliability of their representations. Before that, I was a postdoctoral researcher at Inria and UMR TETIS in Montpellier, and I received my PhD in computer science from Technological University Dublin.</p>
+</section>
+
+<section id="research">
+  <h2>Research</h2>
+  <div class="themes">
+    <div class="theme">
+      <h3>Self-supervised learning across sensors</h3>
+      <p>Learning from optical and radar (Sentinel-1/2) imagery without labels, using different sensors as views of the same scene.</p>
+    </div>
+    <div class="theme">
+      <h3>Cross-view vision–language learning</h3>
+      <p>Aligning satellite images and time series with geotagged ground photographs and text for zero-shot mapping of land use, crops and habitats.</p>
+    </div>
+    <div class="theme">
+      <h3>Interpretability and reliability</h3>
+      <p>Testing what learned features encode with sparse autoencoders and concept annotations, and studying label noise in remote-sensing data.</p>
+    </div>
+  </div>
+  <div class="now">
+    <p><b>Current focus.</b> How Earth observation models represent environmental change over time: I develop tests that vary the order and timing of observations while controlling for calendar cues, with the longer-term aim of studying how vegetation responds to climate variability and extremes.</p>
+  </div>
+</section>
+
+<section id="publications">
+  <h2>Selected publications</h2>
+  <ul class="pubs">
+    <li>
+      <div class="pt">TimeSenCLIP: A time series vision–language model for remote sensing</div>
+      <div class="pa"><b>P. Jain</b>, D. Marcos, D. Ienco, R. Interdonato, T. Berchoux</div>
+      <div class="pv"><em>ISPRS Journal of Photogrammetry and Remote Sensing</em>, 236, 99–119, 2026</div>
+      <div class="pl"><a href="https://doi.org/10.1016/j.isprsjprs.2026.03.043">Paper</a><a href="https://github.com/pallavijain-pj/TimeSenCLIP">Code</a></div>
+    </li>
+    <li>
+      <div class="pt">Evaluating the interpretability of sparse autoencoders with concept annotations</div>
+      <div class="pa">J. Klotz, C. F. Dantas, <b>P. Jain</b>, D. Marcos, B. Demir</div>
+      <div class="pv"><em>European Conference on Computer Vision (ECCV)</em>, 2026</div>
+      <div class="pl"><a href="https://doi.org/10.1007/978-3-032-36987-1_37">Paper</a></div>
+    </li>
+    <li>
+      <div class="pt">Data-centric benchmark for label noise estimation and ranking in remote sensing binary building segmentation</div>
+      <div class="pa">K. Nogueira et al. (incl. <b>P. Jain</b>)</div>
+      <div class="pv"><em>Neurocomputing</em>, 2026</div>
+      <div class="pl"><a href="https://doi.org/10.1016/j.neucom.2026.134891">Paper</a></div>
+    </li>
+    <li>
+      <div class="pt">SenCLIP: Enhancing zero-shot land-use mapping for Sentinel-2 with ground-level prompting</div>
+      <div class="pa"><b>P. Jain</b>, D. Ienco, R. Interdonato, T. Berchoux, D. Marcos</div>
+      <div class="pv"><em>IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)</em>, 2025</div>
+      <div class="pl"><a href="https://ieeexplore.ieee.org/document/11147604">Paper</a><a href="https://github.com/pallavijain-pj/SenCLIP">Code</a></div>
+    </li>
+    <li>
+      <div class="pt">EcoWikiRS: Learning ecological representation of satellite images from weak supervision with species observations and Wikipedia</div>
+      <div class="pa">V. Zermatten, J. Castillo-Navarro, <b>P. Jain</b>, D. Tuia, D. Marcos</div>
+      <div class="pv"><em>CVPR Workshops (EarthVision)</em>, 2025</div>
+      <div class="pl"><a href="https://openaccess.thecvf.com/content/CVPR2025W/EarthVision/papers/Zermatten_EcoWikiRS_Learning_Ecological_Representation_of_Satellite_Images_from_Weak_Supervision_CVPRW_2025_paper.pdf">Paper</a><a href="https://arxiv.org/abs/2504.19742">arXiv</a></div>
+    </li>
+    <li>
+      <div class="pt">Aligning geo-tagged CLIP representations and satellite imagery for few-shot land use classification</div>
+      <div class="pa"><b>P. Jain</b>, D. Marcos, D. Ienco, R. Interdonato, A. Dhakal, N. Jacobs, T. Berchoux</div>
+      <div class="pv"><em>IEEE International Geoscience and Remote Sensing Symposium (IGARSS)</em>, 2024</div>
+    </li>
+    <li>
+      <div class="pt">Self-supervised learning for invariant representations from multi-spectral and SAR images</div>
+      <div class="pa"><b>P. Jain</b>, B. Schoen-Phelan, R. Ross</div>
+      <div class="pv"><em>IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing</em>, 2022</div>
+      <div class="pl"><a href="https://doi.org/10.1109/JSTARS.2022.3204888">Paper</a></div>
+    </li>
+    <li>
+      <div class="pt">Automatic flood detection in Sentinel-2 images using deep convolutional neural networks</div>
+      <div class="pa"><b>P. Jain</b>, B. Schoen-Phelan, R. Ross</div>
+      <div class="pv"><em>ACM Symposium on Applied Computing (SAC)</em>, 2020</div>
+    </li>
+  </ul>
+  <p style="margin-top:14px;font-size:15px;color:var(--muted)">Full list on <a href="https://scholar.google.com/citations?user=MMYyjyIAAAAJ">Google Scholar</a>.</p>
+</section>
+
+<section id="experience">
+  <h2>Experience and education</h2>
+  <div class="tl">
+    <div class="y">2026 – present</div>
+    <div class="e"><b>Postdoctoral Researcher</b>, ISP group, Universitat de València, Spain<span>Horizon Europe project ELLIOT · with Prof. Gustau Camps-Valls</span></div>
+    <div class="y">2023 – 2026</div>
+    <div class="e"><b>Postdoctoral Researcher</b>, Inria and CIHEAM-IAMM, UMR TETIS, Montpellier, France<span>Horizon Europe project GRANULAR · with Dr. Diego Marcos, Dr. Dino Ienco, Dr. Roberto Interdonato and Dr. Tristan Berchoux · co-supervision of a PhD student and a visiting PhD student (EPFL)</span></div>
+    <div class="y">2018 – 2023</div>
+    <div class="e"><b>PhD in Computer Science</b>, Technological University Dublin / ADAPT Centre, Ireland<span>Knowledge transfer and representation learning in remote sensing using self-supervised methods · funded by Science Foundation Ireland</span></div>
+    <div class="y">2017 – 2018</div>
+    <div class="e"><b>MSc in Data Analytics</b> (First Class Honours), Dublin Institute of Technology, Ireland</div>
+    <div class="y">2013 – 2017</div>
+    <div class="e"><b>IT Analyst</b>, Tata Consultancy Services, India</div>
+    <div class="y">2008 – 2012</div>
+    <div class="e"><b>BEng in Electronics and Communication</b>, RGTU, India</div>
+  </div>
+</section>
+
+<section id="service">
+  <h2>Service</h2>
+  <ul class="plain">
+    <li>Reviewer for IEEE TPAMI, IEEE TGRS, ISPRS JPRS, Neurocomputing, WACV, BMVC and IGARSS</li>
+    <li>Technical committee, MVEO Workshop at BMVC 2024</li>
+    <li>Collaborations with EPFL, BIFOLD/TU Berlin, GFZ Potsdam and IRD</li>
+  </ul>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Image and Signal Processing group, Universitat de València, Spain<br>
+  Email: <a href="mailto:pallavi.jainpj@live.com">pallavi.jainpj@live.com</a></p>
+</section>
+</main>
+
+<footer><div class="wrap">Last updated December 2026</div></footer>
+</body>
+</html>
